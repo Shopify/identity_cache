@@ -43,7 +43,7 @@ GEM
     bigdecimal (3.2.2)
     byebug (12.0.0)
     cityhash (0.6.0)
-    concurrent-ruby (1.3.5)
+    concurrent-ruby (1.3.7)
     connection_pool (2.5.3)
     dalli (3.2.8)
     date (3.5.1)
